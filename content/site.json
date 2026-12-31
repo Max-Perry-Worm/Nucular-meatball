@@ -1,0 +1,31 @@
+{
+  "bandName": "Nuclear Meatball",
+  "logo": "assets/logo.png",
+  "bannerImage": "assets/banner.png",
+  "marquee": "\u26a1 NUCLEAR MEATBALL \u2022 LOUDER THAN THE APOCALYPSE \u2022 BOOKING NOW \u26a1",
+  "marqueeSpeed": 22,
+  "toursTitle": "TOURS",
+  "tours": [
+    {
+      "date": "2027-01-17",
+      "city": "Philadelphia, PA",
+      "venue": "The Underground",
+      "ticketUrl": ""
+    },
+    {
+      "date": "2027-02-06",
+      "city": "New York, NY",
+      "venue": "The Noise Room",
+      "ticketUrl": ""
+    }
+  ],
+  "aboutTitle": "WHO WE ARE",
+  "aboutText": "We are Nuclear Meatball. Loud riffs, big noise, and absolutely no nutritional value. More about the band is coming soon.",
+  "aboutImage": "assets/about.jpg",
+  "reachTitle": "REACH OUT",
+  "reachText": "Want to book us, ask a question, or just make some noise? Send us a message.",
+  "footerText": "\u00a9 Nuclear Meatball. All Rights Reserved.",
+  "backgroundImage": "assets/background.jpg",
+  "accent": "#ff2525",
+  "neon": "#6dff00"
+}
