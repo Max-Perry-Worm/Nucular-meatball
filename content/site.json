@@ -2,7 +2,7 @@
   "bandName": "Nuclear Meatball",
   "logo": "assets/logo.png",
   "bannerImage": "assets/banner.png",
-  "marquee": "Mmm Balls 🤤🤤🤤",
+  "marquee": "ENTER THE NOISE • BE LOUD • EAT MEATBALLS ",
   "marqueeSpeed": 10,
   "toursTitle": "TOURS",
   "tours": [
@@ -19,7 +19,7 @@
   "reachTitle": "REACH OUT",
   "reachText": "Talk To Us",
   "footerText": "© Nuclear Meatball 2027. All Rights Reserved.",
-  "backgroundImage": "assets/background.jpeg",
+  "backgroundImage": "assets/background.png",
   "accent": "#ff2525",
   "neon": "#6dff00"
 }
