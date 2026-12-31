@@ -22,8 +22,19 @@ async function load(){
     apply(await r.json());
   }catch(e){document.querySelector("#formStatus").textContent="Site content could not load.";console.error(e);}
 }
-document.querySelector("#contactForm").addEventListener("submit",e=>{
+document.querySelector("#contactForm").addEventListener("submit",async e=>{
   e.preventDefault();
-  document.querySelector("#formStatus").textContent="Sorry, messages are not being accepted right now.";
+  const form=e.currentTarget, status=document.querySelector("#formStatus"), button=form.querySelector("button");
+  button.disabled=true;
+  status.textContent="Sendingâ¦";
+  try{
+    const r=await fetch("https://formspree.io/f/xaejkpak",{method:"POST",headers:{Accept:"application/json"},body:new FormData(form)});
+    if(!r.ok) throw new Error(`Send failed (${r.status})`);
+    form.reset();
+    status.textContent="Message sent. Thanks for reaching out!";
+  }catch(err){
+    status.textContent="Sorry, the message could not be sent. Please try again later.";
+    console.error(err);
+  }finally{button.disabled=false;}
 });
 load();
