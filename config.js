@@ -1,0 +1,7 @@
+//CODED BY MAXPERRY@WORMSTUDIOS.ORG. REMOVAL OF THIS TEXT OR USES OF THIS CODE OUTSIDE OF NUCLEAR MEATBALL IS UNLAWFUL.
+window.NM_CONFIG = {
+  owner: "Max-Perry-Worm",
+  repo: "Nucular-meatball",
+  branch: "main",
+  token: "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"
+};
