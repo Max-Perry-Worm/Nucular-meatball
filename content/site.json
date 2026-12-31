@@ -7,10 +7,10 @@
   "toursTitle": "TOURS",
   "tours": [
     {
-      "date": "6/7/2027  Tung Tung City  The Tralalero  exampleticket",
-      "city": "",
-      "venue": "",
-      "ticketUrl": ""
+      "date": "6/7/2027",
+      "city": "Tung Tung City",
+      "venue": "The Tralalero",
+      "ticketUrl": "exampleticket"
     }
   ],
   "aboutTitle": "WHO WE ARE",
