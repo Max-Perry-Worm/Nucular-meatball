@@ -11,7 +11,7 @@ function apply(data){
   document.documentElement.style.setProperty("--green",data.neon||"#6dff00");
   const list=document.querySelector("#tourList"); list.replaceChildren();
   (data.tours||[]).forEach(t=>{const row=document.createElement("article");row.className="tour";
-    const info=document.createElement("span");info.textContent=[t.date,t.city,t.venue].filter(Boolean).join("|");row.append(info);
+    const info=document.createElement("span");info.textContent=[t.date,t.city,t.venue].filter(Boolean).join(" | ");row.append(info);
     if(t.ticketUrl){const a=document.createElement("a");a.href=t.ticketUrl;a.target="_blank";a.rel="noopener";a.textContent="TICKETS";row.append(a);}list.append(row);
   });
 }
